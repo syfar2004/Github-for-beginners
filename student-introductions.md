@@ -17,11 +17,11 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 <!-- Add your introduction below this line -->
 
 ### [Your Name Here]
-- **GitHub Username:** @yourusername
-- **Location:** 
-- **Background:** 
-- **Learning Goals:** 
-- **Fun Fact:** 
-- **Date Added:** 
+- **GitHub Username:** @syfar2004
+- **Location:** SLTC
+- **Background:** undergraduate
+- **Learning Goals:** to achive new height
+- **Fun Fact:** i can adapt
+- **Date Added:** 04/07/2026
 
 
